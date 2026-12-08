@@ -1,0 +1,20 @@
+{
+  "name": "threatlens",
+  "package": "threatlens",
+  "version": "1.0.0",
+  "title": "مكتبة threatlens للغة APL",
+  "description": "مكتبة threatlens للغة APL. كلمات عربية للغة APL تلف حزمة threatlens.",
+  "entry": "threatlens_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "threatlens"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "threatlens"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-threatlens"
+}
